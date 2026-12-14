@@ -36,19 +36,19 @@ client.urgent           $c3      $c3     $fg     $c3         $c3
 
 bar {
     position bottom
-	  status_command i3status -c ~/.config/i3status/i3status.conf 
+	status_command i3status -c ~/.config/i3status/i3status.conf 
     font pango: JetBrainsMono Nerd Font 14
 
-        colors {
-                        background #08090a
-                        separator #181a1d
+    colors {
+        background #000000
+        separator  #080808
 
-                        #                   borda   fundo   texto
-                        focused_workspace   #050505 #0f1113 #00ff88
-                        #active_workspace   #0a0b0c #0a0b0c #d8dee9
-                        #inactive_workspace #08090a #08090a #555b63
-                        #urgent_workspace   #0a0a0a #0a0a0a #ff3b3b
-        }
+    	#                   borda     fundo     texto
+    	focused_workspace   #180b20   #080510   #a970c9
+    	active_workspace    #080808   #030303   #b8aeb2
+    	inactive_workspace  #000000   #000000   #292326
+    	urgent_workspace    #250000   #080000   #ff001e
+	}
 }
 
 
